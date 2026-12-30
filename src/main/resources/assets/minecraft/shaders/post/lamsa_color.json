@@ -1,0 +1,17 @@
+{
+  "targets": ["swap"],
+  "passes": [
+    {
+      "name": "lamsa_color",
+      "intarget": "minecraft:main",
+      "outtarget": "swap",
+      "uniforms": [
+        { "name": "Saturation", "values": [1.18] },
+        { "name": "Contrast", "values": [1.06] },
+        { "name": "Shadow", "values": [0.15] },
+        { "name": "Warmth", "values": [0.03] }
+      ]
+    },
+    { "name": "blit", "intarget": "swap", "outtarget": "minecraft:main" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "lamsa",
+  "version": "1.0.0",
+  "name": "Lamsa",
+  "environment": "client",
+  "entrypoints": { "client": ["com.lamsa.Lamsa"] },
+  "mixins": ["lamsa.mixins.json"],
+  "depends": { "minecraft": "1.20.1", "fabricloader": ">=0.15.0", "fabric-api": "*" }
+}

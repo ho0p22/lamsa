@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.lamsa.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": ["GameRendererMixin", "FogRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

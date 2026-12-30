@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.vibes.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": ["FogMixin", "GameRendererAccessor"],
+  "injectors": { "defaultRequire": 1 }
+}
